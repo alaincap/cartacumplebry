@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cumpleaños Anime - Login</title>
+  <style>
+    /* Fondo Anime */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url("img/fondo1.jpg") no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* Contenedor Glassmorphism */
+    .login-container {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+      text-align: center;
+      animation: aparecer 0.8s ease-in-out;
+      width: 90%;
+      max-width: 400px;
+      border: 2px solid rgba(255,255,255,0.3);
+    }
+
+    .login-container h1 {
+      color: #4a90e2;
+      font-size: 1.8em;
+      margin-bottom: 15px;
+    }
+
+    .login-container p {
+      color: #f0f0f0;
+      font-size: 1em;
+      margin-bottom: 15px;
+    }
+
+    input {
+      padding: 12px;
+      width: 100%;
+      border: 2px solid #4a90e2;
+      border-radius: 10px;
+      outline: none;
+      margin: 12px 0;
+      font-size: 1em;
+      box-sizing: border-box;
+      background: rgba(255,255,255,0.7);
+    }
+
+    button {
+      background: linear-gradient(135deg, #4a90e2, #6a5acd);
+      border: none;
+      padding: 12px;
+      border-radius: 10px;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.3s;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #6a5acd, #4a90e2);
+      transform: scale(1.05);
+    }
+
+    /* Animación aparecer */
+    @keyframes aparecer {
+      from { opacity: 0; transform: scale(0.9);}
+      to { opacity: 1; transform: scale(1);}
+    }
+
+    /* Responsividad */
+    @media (max-width: 600px) {
+      .login-container {
+        padding: 20px;
+        max-width: 95%;
+      }
+      .login-container h1 {
+        font-size: 1.5em;
+      }
+      input, button {
+        font-size: 0.9em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Pantalla Login -->
+  <div class="login-container" id="login">
+    <h1>🎂 ¡Feliz Cumpleaños! 🎉</h1>
+    <p>Como te digo normalemte tu nombre "en minusculas"</p>
+    <input type="text" id="nombre" placeholder="Tu nombre aquí...">
+    <button onclick="entrar()">Entrar</button>
+  </div>
+
+  <script>
+    function entrar() {
+      const nombre = document.getElementById("nombre").value.trim();
+      if(nombre == "brayan"){
+        window.location.href = "carta.html";
+        
+      }
+      else{
+        alert("Por favor ingresa tu nombre 🙌");
+        return;
+      }
+     
+    }
+  </script>
+</body>
+</html>
+
+

@@ -1,0 +1,75 @@
+/* Fondo estilo videojuego / anime */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('img/fondo1.jpg') no-repeat center center fixed;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.carta-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Carta Glassmorphism estilo anime */
+.carta {
+  position: relative;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  padding: 25px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  color: #fff;
+  animation: aparecer 0.8s ease-in-out;
+}
+
+.mensaje {
+  font-size: 1.2em;
+  line-height: 1.5em;
+  min-height: 120px;
+  margin-bottom: 20px;
+  transition: all 0.5s ease;
+}
+
+/* Botones */
+.botones button {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+  margin: 0 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.botones button:hover {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #ee0979, #ff6a00);
+}
+
+/* Animación aparecer */
+@keyframes aparecer {
+  from { opacity: 0; transform: scale(0.9);}
+  to { opacity: 1; transform: scale(1);}
+}
+
+/* Canvas confetti */
+#confetti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}

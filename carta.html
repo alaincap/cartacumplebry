@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Cumpleaños Gamer</title>
+  <style>
+    /* Reset y tipografía */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Press Start 2P', cursive; }
+    body {
+      background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      flex-direction: column;
+    }
+
+    /* Música en autoplay, oculto */
+    audio { display: none; }
+
+    /* Contenedor de carta */
+    .carta-container {
+      background: rgba(0, 0, 0, 0.7);
+      border: 3px solid #00ffea;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 500px;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 20px #00ffea;
+    }
+
+    /* Animación de carta */
+    .carta-container h1 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      animation: glow 1.5s infinite alternate;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px #00ffea; }
+      100% { text-shadow: 0 0 20px #00ffea, 0 0 30px #ff00ff; }
+    }
+
+    /* Mensajes */
+    .mensaje {
+      display: none;
+      font-size: 0.9rem;
+      line-height: 1.4;
+      margin-bottom: 20px;
+    }
+
+    .mensaje.active { display: block; }
+
+    /* Botones */
+    .botones {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .botones button {
+      background: #00ffea;
+      border: none;
+      color: #000;
+      font-weight: bold;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .botones button:hover {
+      background: #ff00ff;
+      color: #fff;
+    }
+
+    /* Confetti */
+    .confetti {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: #ff0;
+      top: 0;
+      animation: caer 3s linear infinite;
+    }
+
+    @keyframes caer {
+      0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(500px) rotate(360deg); opacity: 0; }
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .carta-container { padding: 15px; }
+      .carta-container h1 { font-size: 1.2rem; }
+      .mensaje { font-size: 0.8rem; }
+      .botones button { padding: 8px 15px; font-size: 0.8rem; }
+    }
+    .titulo {
+    text-align: center;
+    font-size: 28rem; /* Centra horizontalmente */
+    margin-bottom: 100px; /* Espacio debajo del título */
+    
+}
+.boton-gamer {
+    background: #00ffea;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #00ffea, 0 0 20px #ff00ff;
+    font-family: 'Press Start 2P', cursive;
+}
+
+.boton-gamer:hover {
+    background: #ff00ff;
+    color: #fff;
+    box-shadow: 0 0 20px #ff00ff, 0 0 30px #00ffea;
+}
+.titulo h1 {
+    font-size: 500rem; /* Tamaño de letra grande */
+    color: #00ffea; /* Color neón estilo gamer */
+    text-shadow: 0 0 10px #00ffea, 0 0 20px #ff00ff; /* Brillo animado */
+    animation: glow 1.5s infinite alternate; /* Animación de glow */
+}
+
+/* Animación de glow */
+@keyframes glow {
+    0% { text-shadow: 0 0 5px #00ffea; }
+    100% { text-shadow: 0 0 20px #00ffea, 0 0 30px #ff00ff; }
+}
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+    .titulo h1 {
+        font-size: 1.5rem;
+    }
+}
+  </style>
+</head>
+<body>
+
+  <!-- Música de fondo -->
+  <audio id="musica" loop>
+  <source src="Kimetsu No Yaiba  OST  Kamado Tanjirou No Uta  Sub. Español & Romaji. (AMV).mp3" type="audio/mp3">
+  Tu navegador no soporta audio.
+</audio>
+  <div class="titulo">
+    <h1>¡Feliz Cumpleaños Bro 🥳</h1>
+  </div>
+
+  <div class="carta-container">
+    
+    <div class="mensaje active" id="msg1">
+      hola bro este es un pequeño detalle asi que aprovecho el tiempo para decirte algunas cosas, eres alguien espectacular
+      despeus de todo lo que paso este año eres alguien fuerte y eso es de admirar y tambien es de orgullo, 
+      y espero que sigas asi bueno aqui tu amigo te desea lo mejor
+    </div>
+    <div class="mensaje" id="msg2">
+      Bueno en lo demas no te estreses mucho todo a su tiempo una cosa a la vez con los problemas bro no todo se puede resolver rapido 
+      pero tampoco es imposible, ademas tenemso que cumplir muchas metas asi que tenemos mas tiempo,  
+    </div>
+    <div class="mensaje" id="msg3">
+      En lo que me dijiste que aun no puedes superar ese malestar de salir con alguien a comer, ese incoveniente a que solucionrlo seria comenxzar con eso primero
+      si quieres ayuda aqui estare bro bueno igual estare al tanto, ya nos conocemos desde niños y para mi fue lo mejor que me hubiera pasado
+    </div>
+    <div class="mensaje" id="msg4">
+      Este es el ultimo mensaje bro, que despues de todo no estas solo tienes a todos los que te queremos aveces las cosas que nos pasan son por un proposito
+      para formarnos en la vida ser fuertes ante los sucesos que pueda pasar sean buenos y malos como se dice PORQUE CAEMOS "PARA APRENDER A LEVANTARNOS"
+      y eso lo demostraste a ti mismo ten mas confianza en ti se viene cosas mejores adelante, y bro se que aveces nesecitamos un abrazo de la persona que queremos
+      pues cuando lo quieras y lo deseas esta ahi lo sentiras au nque no se vea se siente y siempre estara contigo 
+      y lo digo porque tu mama estara contigo siempre asi que no a que defraudarla.
+      dicho esto bro felicidades sigue cumpliendo mas años y vamos por mas metas, mas convenciones de anime, mas ir al cine y mas buenos momentos
+      a por cierto si presionas el boton de anime te llevara a los animes que te recomiendo ver si alguan vez tienes tiempo nose cuanto tiempo estara activo este sitio le sacas captura GGG
+      <div class="titulo">
+    <h1>CON CARIÑO: TU BRO ALAIN</h1>
+      </div>
+      <button class="boton-gamer" id="btnSiguiente">ANIME</button>
+    </div>
+
+    <div class="botones">
+      <button id="atras">Atrás</button>
+      <button id="siguiente">Siguiente</button>
+    </div>
+  </div>
+
+  <script>
+    window.addEventListener('load', () => {
+    const musica = document.getElementById('musica');
+    // Intentar reproducir automáticamente
+    const playPromise = musica.play();
+
+    if (playPromise !== undefined) {
+      playPromise.then(() => {
+        // Música iniciada automáticamente
+        console.log("Música reproduciéndose");
+      }).catch(error => {
+        // Si el autoplay está bloqueado, esperar interacción del usuario
+        console.log("Autoplay bloqueado, se necesita clic");
+        document.body.addEventListener('click', () => {
+          musica.play();
+        }, { once: true });
+      });
+    }
+  });
+    // Navegación entre mensajes
+    const mensajes = document.querySelectorAll('.mensaje');
+    let index = 0;
+
+    const actualizarMensaje = () => {
+      mensajes.forEach(m => m.classList.remove('active'));
+      mensajes[index].classList.add('active');
+    };
+
+    document.getElementById('siguiente').addEventListener('click', () => {
+      index = (index + 1) % mensajes.length;
+      actualizarMensaje();
+    });
+
+    document.getElementById('atras').addEventListener('click', () => {
+      index = (index - 1 + mensajes.length) % mensajes.length;
+      actualizarMensaje();
+    });
+
+    // Confetti random
+    for(let i=0;i<50;i++){
+      let confetti = document.createElement('div');
+      confetti.classList.add('confetti');
+      confetti.style.left = Math.random()*100+'%';
+      confetti.style.background = `hsl(${Math.random()*360}, 100%, 50%)`;
+      confetti.style.animationDuration = 2 + Math.random()*3 + 's';
+      confetti.style.width = confetti.style.height = 5 + Math.random()*10 + 'px';
+      document.body.appendChild(confetti);
+    }
+    document.getElementById("btnSiguiente").addEventListener("click", function() {
+    window.location.href = "anime.html"; // Cambia por la ruta de tu segunda pantalla
+});
+  </script>
+</body>
+</html>
